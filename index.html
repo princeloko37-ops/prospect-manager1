@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#12355b">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Prospect Manager</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a href="#/" class="brand">PROSPECT MANAGER</a><a href="#/menu" class="more" aria-label="Menu">☰</a></header>
+<main id="vue">Chargement…</main>
+<nav>
+  <a href="#/">Accueil</a>
+  <a href="#/prospects">Prospects</a>
+  <a href="#/campagnes">Campagnes</a>
+  <a href="#/relances">Relances</a>
+</nav>
+<div id="toast" role="status"></div>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
